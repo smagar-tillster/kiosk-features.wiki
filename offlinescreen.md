@@ -20,12 +20,22 @@ The following key-value pairs are present in the `obj` object:
 
   >When set to `false`, the application will display offline messages only in the default language.
 
-## showQRCode
-- **Description**: Determines whether to display a QR code.
-- **Type**: Boolean
-- **Possible Values**: `true` or `false`
-- **Functionality**: 
-  >When set to `true`, a QR code is displayed.
-  
-  >When set to `false`, the QR code is hidden.
+## Display QR code on Offline pages
+- **Description**: Converts url into a QR code image and diplays on offline page
+- **Configurations**:
+    > showQRCode=true/false
+    - Determines whether to display a QR code. 
+
+- **Implementation**:
+    - This implemetation uses url source that is populated in env. ??
+    - url \is converted to a qrcode usig function 
+    - the qrcode is base64 encvoded and provided to for function 
+    - this gets displayed as QR code on offline template.
+    - Implemented for xx
+
+- Diagram
+``` mermaid
+graph LR
+    A --> B
+```
 
