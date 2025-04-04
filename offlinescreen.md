@@ -33,9 +33,9 @@ The following key-value pairs are present in the `obj` object:
     - this gets displayed as QR code on offline template.
     - Implemented for xx
 
-- Diagram
-``` mermaid
-graph LR
-    A --> B
+
+```
+ dataHolder.takeOffline = dataHolder.tenantDataFetchFailed || !json || json && (json.statusCode !== 0 || json.kioskForcedOffline || !json.posOk ||
+                            (SUPPRESS_OFFLINE_IF_PRINTER_DOWN ? !SUPPRESS_OFFLINE_IF_PRINTER_DOWN : !json.printerOk)); // override printer status
 ```
 
